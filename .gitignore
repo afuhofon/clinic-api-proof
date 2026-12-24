@@ -1,0 +1,4 @@
+data/bookings.json
+data/events.log
+__pycache__/
+*.pyc
